@@ -1,0 +1,52 @@
+*{
+    margin:0;
+  padding:0;
+  box-sizing: border-box;
+  }
+  
+  body {
+  background-image: url(neymar-4k-77f7mopjv7gszus5.jpg); /*baixar um foto para fundo*/
+  background-size: cover;      /* preenche todo espaço */
+  background-position: center; /* centraliza imagem */
+  height: 100vh;               /* altura tela */
+  
+  /*deixa caixa no centro*/
+  display: flex;
+  align-items: center;
+  justify-content:center;
+     
+  }
+   
+   .caixaApp {
+  background-color: rgb(92, 17, 230); /*modificar*/
+  width:450px;/*modificar*/
+  padding: 35px; /*modificar*/
+  border-radius: 25px;
+  }
+  .texto{
+      width:100%;
+  height:100px;
+  border:none;
+  outline: none;/* borda quando clica*/
+  background-color: #ffffff1a; /*modificar*/
+  color: rgb(115, 156, 156);/*cor do texto modificar*/
+  padding:15px;/*modificar espaço interno*/
+  }
+     
+      .tradução {
+  padding: 15px;
+  background-color: #ECE4E41A;
+  }
+  .traducao {
+  font-size: 18px;/*modificar */
+  color: #00000099;
+  /*modificar*/
+  }
+  .titulo-traducao {
+  color: #00000099;
+  font-size: 14px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+   
+  }
+  
